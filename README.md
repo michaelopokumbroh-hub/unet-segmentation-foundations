@@ -1,7 +1,9 @@
-# Medical-Image-Segmentation-unet
-Binary semantic segmentation using UNet and ResNet34+UNet on the Oxford-IIIT Pet Dataset with PyTorch.
+# U-Net Segmentation Foundations
 
-# Medical Image Segmentation (UNet & ResNet34+UNet)
+A segmentation-foundations project; methods transfer to my medical imaging work.
+
+
+Binary semantic segmentation using UNet and ResNet34+UNet on the Oxford-IIIT Pet Dataset with PyTorch.
 
 ## Overview
 This project implements binary semantic segmentation on the Oxford-IIIT Pet Dataset using deep learning techniques.
@@ -38,8 +40,8 @@ Two architectures were developed and compared:
 
 | Model | Best Dice Score |
 |------|---------------|
-| UNet | **0.899** |
-| ResNet34+UNet | ~0.874 |
+| UNet | 0.8957|
+| ResNet34+UNet | ~0.8738|
 
 - Based on validation results, the standard UNet achieved a superior dice score of 0.8957, compared to 0.8738 for the ResNet34-UNet. This shows that the standard UNet's architecture was more effective at capturing the specific spatial features of the pet dataset at this resolution. However the ResNet34-UNet was more than twice as fast, processing at 9.12 it/s compared to the UNet's 4.17 it/s.
 
